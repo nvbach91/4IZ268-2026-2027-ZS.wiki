@@ -47,7 +47,7 @@ Materiály viz menu vpravo
 ## Základní nástroje pro vývoj webových stránek a aplikací
 - Webové prohlížeče
 
-![image](https://github.com/user-attachments/assets/8d347aaa-bacb-4955-8a35-e6e2b527ec14)
+<img width="838" height="903" alt="image" src="https://github.com/user-attachments/assets/6cdb692d-20e8-4129-a392-e8c14eea475d" />
 
 - Editor kódu
   - **[VS Code](https://code.visualstudio.com/)**
