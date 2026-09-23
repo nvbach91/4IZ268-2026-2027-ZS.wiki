@@ -1,5 +1,5 @@
 ## Pokyny k SP1
-  - Formulář pro návrh SP1 **https://forms.gle/eMgb6ZGztQigbhbo9** - deadline = konec 4. výukového týdne (neděle)
+  - Formulář pro návrh SP1 **https://forms.gle/eMgb6ZGztQigbhbo9** - deadline = konec 5. výukového týdne (neděle)
   - Deadline pro odevzdání hotové semestrálky: konec 12. výukového týdne
   - Opravy do zkouškového období (do obhajoby)
   - Web musí být online pod odkazem https://eso.vse.cz/~xname/sp1/
