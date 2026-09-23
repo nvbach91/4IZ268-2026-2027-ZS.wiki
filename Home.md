@@ -7,8 +7,8 @@ Materiály viz menu vpravo
 | 25.09.2026     | LAB01     | HTML           |
 | 02.10.2026     | LAB02     | CSS            |
 | 09.10.2026     | LAB03     |                |
-| 16.10.2026     | LAB04     | JavaScript     |
-| 23.10.2026     | LAB05     |                |
+| 16.10.2026     | LAB04     |                |
+| 23.10.2026     | LAB05     | JavaScript     |
 | 30.10.2026     | LAB06     |                |
 | ~~06.11.2026~~ | ~~LAB07~~ | Inovační týden |
 | 13.11.2026     | LAB08     |                |
