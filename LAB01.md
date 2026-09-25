@@ -557,7 +557,7 @@ cvXX/
   - zde bude nadpis a navigace s odkazy na všechny 4 vytvořené stránky, včetně této
   - tuto stejnou navigaci vložte i do ostatních stránek, tak aby odkazy fungovaly na všech stránkách
   - vyzkoušejte navigaci proklikem na všech stránkách
-- Všechny stránky zvalidujte v HTML validátoru a poté přidejte odkaz pro validaci stránky do každé stránky (viz obr. níže)
+- Všechny stránky zvalidujte v HTML validátoru https://validator.w3.org/ a poté přidejte odkaz pro validaci stránky do každé stránky (viz obr. níže)
 
 ![image](https://user-images.githubusercontent.com/20724910/135747967-ed850eaf-6415-4566-95ef-e83fe9586d0c.png)
 
