@@ -140,6 +140,7 @@ selektor {
   - [HTML dokument](https://github.com/nvbach91/4IZ268-2026-2027-ZS/blob/main/www/nguv03/cv02x/blog/index.html)
   - [náhled řešení 1](https://github.com/nvbach91/nvbach91/assets/20724910/61babdfa-ac8d-4bc3-ab04-824a9f059357)
   - [náhled řešení 2](https://github.com/nvbach91/nvbach91/assets/20724910/a06d64eb-5124-4698-89d9-5104dae08891)
+  - veškeré použité obrázky na stránce musí být stažené do vlastních složek a musí být optimalizované (zmenšené a zkompresované)
 
 ### Termín odevzdání
 - 23:59:59 před dalším cvičením
