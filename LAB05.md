@@ -1,3 +1,10 @@
+# Pozor změna výukového serveru eso v AR 2026/2027
+- server eso.vse.cz bude mít odstávku na údržbu
+- místo eso.vse.cz používejte eso-2025.vse.cz
+- tam ve svých domovských adresářích může chybět odkaz `public_html`, ale můžete si to sami vytvořit
+
+<img width="557" height="816" alt="image" src="https://github.com/user-attachments/assets/72cd17fa-66d5-45a0-bf95-631903198b18" />
+
 # Vývoj webových aplikací - JavaScript
 - https://4iz268.github.io/cviceni/
 
