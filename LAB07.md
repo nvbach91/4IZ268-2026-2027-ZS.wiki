@@ -71,14 +71,16 @@ console.log("C");
 - komunikace mezi klientem (prohlížeč) a serverem probíhá přes HTTP protokol (většinou RESP API)
 - prohlížeč JavaScriptem zakládá a posílá požadavky na server a server vrací odpověď zpátky do prohlížeče
 - v rámci serverové odpovědi najdeme potřebná data pro další zpracování
-```js
+
+<!-- ```js
 fetch('https://pokeapi.co/api/v2/pokemon/pikachu').then((resp) => {
     return resp.json();
 }).then((data) => {
     console.log(data); // tady jsou data
 });
 ```
-nebo pomocí `async/await` syntax
+nebo -->
+pomocí `async/await` syntax
 ```js
 (async () => {
   const resp = await fetch('https://pokeapi.co/api/v2/pokemon/pikachu');
