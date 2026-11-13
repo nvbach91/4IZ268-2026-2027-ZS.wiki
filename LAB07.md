@@ -53,12 +53,13 @@
 
 ## Asynchronní kód
 ```js
-console.log("A");
-async function load() {
+const load = async () => {
   console.log("B");
   const value = await getData();
   console.log(value); // "D"
-}
+};
+
+console.log("A");
 load();
 console.log("C");
 
