@@ -17,6 +17,7 @@
 ## Obsah
 - Formuláře, události, selektory
 - Debugging v prohlížeči
+- Asynchronní kód
 - Projekt Pokedex
   - https://github.com/nvbach91/4IZ268-2026-2027-ZS/tree/master/www/nguv03/cv07x/pokedex
   - Procvičujeme DOM metody, funkce, cykly, event handling, zpracování uživatelských vstupů, atd. 
