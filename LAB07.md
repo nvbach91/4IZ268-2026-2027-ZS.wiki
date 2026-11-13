@@ -55,15 +55,16 @@
 ```js
 const load = async () => {
   console.log("B");
-  const value = await getData();
-  console.log(value); // "D"
+  const response = await fetch('https://dummyjson.com/c/705a-50d9-4de3-abc5');
+  const data = await response.text();
+  console.log(data);
 };
 
 console.log("A");
 load();
 console.log("C");
 
-// output: A B C D
+// output: A B C "D"
 ```
 
 ## fetch API v JavaScriptu (AJAX)
