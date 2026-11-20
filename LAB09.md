@@ -207,6 +207,9 @@ try {
   // using fetch
   try {
     const resp = await fetch('https://jsonplaceholder.typicode.com/users');
+    if (!resp.ok) {
+        throw resp;
+    }
     const data = await resp.json();
     console.log(data);
   } catch (err) {
@@ -225,6 +228,9 @@ try {
   // using fetch
   try {
     const resp = await fetch('https://jsonplaceholder.typicode.com/posts');
+    if (!resp.ok) {
+        throw resp;
+    }
     const data = await resp.json();
     console.log(data);
   } catch (err) {
